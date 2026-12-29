@@ -1,0 +1,12 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: syndexs Docs
+  structure:
+    - type: space
+      key: public-api
+      title: Public API
+      path: api
+      default: true
+      content:
+        directory: ./
+        language: en

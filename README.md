@@ -2,7 +2,7 @@
 
 Endpoints that can be called **without a user or admin session token**.
 
-**Base URL:** `https://<your-api-domain>` (replace before publishing)
+**Base URL:** `https://syndexs.com` (replace before publishing)
 
 ## Response format
 

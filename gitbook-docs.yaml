@@ -1,6 +1,6 @@
 $schema: https://api.gitbook.com/gitbook-docs.yaml
 site:
-  title: syndexs Docs
+  title: Syndexs Docs
   structure:
     - type: space
       key: public-api

@@ -1,8 +1,11 @@
 # Syndexs Public API
 
-Endpoints that can be called **without a user or admin session token**.
+Endpoints that can be called **without a user or admin session token**. Some [OTP steps](otp.md) need a temporary token.
 
-**Base URL:** `https://syndexs.com` (replace before publishing)
+* Market data: start with the [Quickstart](quickstart.md)
+* Live updates: [WebSocket (Socket.IO)](websocket.md)
+
+**Base URL:** `https://api.syndexs.com` (replace before publishing)
 
 ## Response format
 

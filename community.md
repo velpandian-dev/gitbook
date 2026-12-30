@@ -119,6 +119,10 @@ GET /api/user/asset-safety
 
 ## Ask the guide bot
 
+{% hint style="warning" %}
+The path and body of this endpoint are being confirmed. An alternative definition is `POST /api/chatbot/message` with a `message` field (max 2000 characters).
+{% endhint %}
+
 ```
 POST /api/chatbot/ask
 ```

@@ -210,7 +210,7 @@ There are two success shapes. With no second factor (`auth_type` 0) you get the 
 }
 ```
 
-The OTP verification step needs that token, so it is outside this public reference.
+Use that token in the [OTP verification](otp.md) step.
 
 ### Success response (200)
 

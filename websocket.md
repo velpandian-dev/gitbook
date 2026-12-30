@@ -1,22 +1,20 @@
 # WebSocket (Socket.IO)
 
-Real-time market data for guests. No login is needed.
+Real-time Tradebot market data. No login is needed.
 
 | Setting | Value |
 |---|---|
 | Protocol | Socket.IO (a plain WebSocket client will not work) |
-| URL | Same host as the REST API |
+| URL | `https://api.syndexs.com` |
 | Namespace | `/` (default) |
 | Authentication | Send no `token` in `auth` or `query` |
-
-A guest socket receives market data only. Personal rooms, notifications and ticket / P2P chat are not available.
 
 ## Connect
 
 ```js
 import { io } from "socket.io-client";
 
-const socket = io("https://<your-api-domain>");
+const socket = io("https://api.syndexs.com");
 
 socket.on("connect", () => {
   socket.emit("tradebot:subscribe", { symbol: "XNAPUSDT", snapshot: true });

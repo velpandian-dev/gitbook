@@ -2,5 +2,5 @@
 
 * [Introduction](README.md)
 * [Market Data](market-data.md)
-* [TradingView Datafeed](tradingview.md)
+* [XNAP API](tradingview.md)
 * [WebSocket (Socket.IO)](websocket.md)

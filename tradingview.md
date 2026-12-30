@@ -1,4 +1,4 @@
-# TradingView datafeed
+# XNAP API
 
 These return the raw TradingView format, without the `status / message / data` envelope.
 
